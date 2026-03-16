@@ -1,0 +1,5 @@
+azure-identity
+gradio
+openai
+pillow
+python-dotenv
